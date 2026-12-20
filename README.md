@@ -26,7 +26,7 @@ The pipeline is developed on the public Beijing PM2.5 dataset, so it can be test
 - `docs/decisions.md`: design choices, limitations and integration notes
 
 ## How to run
-Click the Open in Colab badge and use Runtime > Run all. A CPU runtime is enough. The notebook downloads the dataset automatically.
+Click the Open in Colab badge and use Runtime > Run all. A CPU runtime is enough. The notebook downloads the dataset automatically.Library versions used for the reported results are in requirements.txt (Google Colab, CPU runtime).
 
 ## Limitations
 - The data is outdoor PM2.5 from Beijing, not indoor VOC. It demonstrates the method, not VOC thresholds.
