@@ -1,0 +1,4 @@
+,RMSE,MAE,test_days
+"ARIMA(2, 0, 0)",70.35,47.41,365
+Persistence (yesterday),74.61,52.56,365
+Training mean,81.32,59.35,365

@@ -1,0 +1,7 @@
+item,value
+rows,43824
+columns (raw),13
+date range,2010-01-01 00:00:00 to 2014-12-31 23:00:00
+missing pm2.5 (raw),2067
+missing pm2.5 (after short-gap fill),1487
+longest gap (h),155
